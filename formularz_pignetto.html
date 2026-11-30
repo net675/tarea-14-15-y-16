@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+	<head>
+		<meta charset="utf-8">
+		<meta name="author" content="Matias Pignetto">
+		<title>Formularz - Matias Pignetto</title>
+	</head>
+	<body style="background-color:#BFE3FF">
+		<h1 style="text-align:center; font-size:40px; color:#003366">Formularz zapisu do Klubu Kibiców Reprezentacji Argentyny</h1>
+		<p style="text-align:center">Kolor tła: #BFE3FF</p>
+		<form enctype="text/plain" action="mailto:mkryniew@ids.gda.pl?subject=Pignetto" method="post">
+		<table style="width:100%; border-collapse:collapse">
+			<tr style="height:200px">
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<b>Dane kibica</b><br><br>
+					<label>Imię &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input name="imie" size="22"></label><br><br>
+					<label>Nazwisko &nbsp;<input name="nazwisko" size="22"></label><br><br>
+					<label>Kraj &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input name="kraj" size="22" value="Argentyna"></label><br><br>
+					<label>Login (max 10 znaków) <input name="login" size="10" maxlength="10"></label><br><br>
+					<label>Hasło &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="password" name="haslo" size="22"></label>
+				</td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<b>Twój ulubiony piłkarz</b><br><br>
+					<label><input type="radio" name="pilkarz" value="messi" checked> Messi</label>
+					<label><input type="radio" name="pilkarz" value="dimaria"> Di María</label>
+					<label><input type="radio" name="pilkarz" value="maradona"> Maradona</label>
+					<label><input type="radio" name="pilkarz" value="batistuta"> Batistuta</label>
+					<br><br>
+					<b>Jak często oglądasz mecze Argentyny?</b><br>
+					<label><input type="radio" name="mecze" value="zawsze"> Zawsze</label><br>
+					<label><input type="radio" name="mecze" value="czasami"> Czasami</label><br>
+					<label><input type="radio" name="mecze" value="rzadko"> Rzadko</label>
+				</td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<b>Oceń ostatni mundial (1 - 5)</b><br><br>
+					<label><input type="radio" name="ocena" value="1"> 1</label>
+					<label><input type="radio" name="ocena" value="2"> 2</label>
+					<label><input type="radio" name="ocena" value="3"> 3</label>
+					<label><input type="radio" name="ocena" value="4"> 4</label>
+					<label><input type="radio" name="ocena" value="5"> 5</label>
+					<br><br>
+					<b>Ulubione miasto Argentyny</b><br>
+					<select name="miasto">
+						<option value="buenosaires">Buenos Aires</option>
+						<option value="cordoba">Córdoba</option>
+						<option value="rosario" selected>Rosario</option>
+						<option value="mendoza">Mendoza</option>
+						<option value="mardelplata">Mar del Plata</option>
+					</select>
+				</td>
+			</tr>
+			<tr style="height:200px">
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<b>Ulubione potrawy argentyńskie</b><br>
+					<label><input type="checkbox" name="potrawa" value="asado"> Asado</label><br>
+					<label><input type="checkbox" name="potrawa" value="empanadas"> Empanadas</label><br>
+					<label><input type="checkbox" name="potrawa" value="milanesa"> Milanesa</label><br>
+					<label><input type="checkbox" name="potrawa" value="choripan"> Choripán</label>
+				</td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<b>Ulubione słodycze</b><br>
+					<label><input type="checkbox" name="slodycze" value="alfajores"> Alfajores</label><br>
+					<label><input type="checkbox" name="slodycze" value="dulce"> Dulce de leche</label><br>
+					<label><input type="checkbox" name="slodycze" value="medialunas"> Medialunas</label>
+					<br><br>
+					<b>Ulubiony zespół muzyczny</b><br>
+					<select name="zespol">
+						<option value="soda">Soda Stereo</option>
+						<option value="cadillacs">Los Fabulosos Cadillacs</option>
+						<option value="piojos">Los Piojos</option>
+						<option value="divididos">Divididos</option>
+					</select>
+				</td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<b>Kibicujesz klubom:</b><br><br>
+					<label><input type="checkbox" name="klub" value="boca" checked> Boca Juniors</label>
+					<label><input type="checkbox" name="klub" value="river"> River Plate</label>
+					<label><input type="checkbox" name="klub" value="racing"> Racing</label>
+					<label><input type="checkbox" name="klub" value="independiente"> Independiente</label>
+					<label><input type="checkbox" name="klub" value="sanlorenzo"> San Lorenzo</label>
+					<br><br>
+					<b>Ulubiony napój</b><br>
+					<select name="napoj">
+						<option value="mate" selected>Mate</option>
+						<option value="terere">Tereré</option>
+						<option value="submarino">Submarino</option>
+					</select>
+				</td>
+			</tr>
+			<tr style="height:160px">
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF" colspan="2">
+					<b>Napisz, dlaczego kibicujesz Argentynie</b><br>
+					<textarea name="opinia" cols="60" rows="5"></textarea>
+				</td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF">
+					<button type="button" onclick="alert('¡Vamos Argentina!')" style="height:50px; width:200px">Przycisk kibica</button><br><br>
+					<button type="button" onclick="alert('Argentyna - mistrz świata 1978, 1986 i 2022')" style="height:50px; width:200px">Ile mundiali?</button>
+				</td>
+			</tr>
+			<tr style="height:100px">
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF"><input type="submit" value="WYŚLIJ" style="height:60px; width:200px"></td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF"><input type="reset" value="CZYŚĆ" style="height:60px; width:200px"></td>
+				<td style="vertical-align:top; padding:12px; border:2px solid #74ACDF"><a href="index.html" target="_top">wróć</a> do strony głównej</td>
+			</tr>
+		</table>
+		</form>
+	</body>
+</html>
